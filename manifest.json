@@ -1,0 +1,16 @@
+{
+  "name": "IRON FIST: NEXUS",
+  "short_name": "Iron Fist",
+  "start_url": "./index.html",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#05070b",
+  "theme_color": "#ff3b30",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
